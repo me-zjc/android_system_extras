@@ -14,7 +14,7 @@ license {
 }
 
 cc_binary {
-    name: "su",
+    name: "su_lineage",
 
     cflags: [
         "-Wall",
